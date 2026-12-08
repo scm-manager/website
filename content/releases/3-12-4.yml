@@ -1,11 +1,14 @@
 tag: 3.12.4
 date: '2026-12-08T15:26:53Z'
 packages:
-- {type: unix, checksum: e08f81c652b2a522061f78eedce6131f1dd1f341bf02248afbaa00406ae6afc6,
-  url: 'https://packages.scm-manager.org/repository/releases/sonia/scm/packaging/unix/3.12.4/unix-3.12.4.tar.gz'}
-- {type: windows, checksum: e45f87498c592f54d88b8896c90e770cda0bd23c7c1b8071803170ee0164a230,
-  url: 'https://packages.scm-manager.org/repository/releases/sonia/scm/packaging/windows/3.12.4/windows-3.12.4.zip'}
-- {type: debian}
-- {type: redhat}
-- {type: docker}
-- {type: k8s}
+- type: unix
+  checksum: e08f81c652b2a522061f78eedce6131f1dd1f341bf02248afbaa00406ae6afc6
+  url: https://packages.scm-manager.org/repository/releases/sonia/scm/packaging/unix/3.12.4/unix-3.12.4.tar.gz
+- type: windows
+  checksum: e45f87498c592f54d88b8896c90e770cda0bd23c7c1b8071803170ee0164a230
+  url: https://packages.scm-manager.org/repository/releases/sonia/scm/packaging/windows/3.12.4/windows-3.12.4.zip
+- type: debian
+- type: redhat
+- type: docker
+- type: k8s
+- type: ces
