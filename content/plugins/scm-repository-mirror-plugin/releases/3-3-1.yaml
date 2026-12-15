@@ -1,0 +1,11 @@
+---
+plugin: "scm-repository-mirror-plugin"
+tag: "3.3.1"
+date: "2026-12-15T15:23:17Z"
+url: "https://packages.scm-manager.org/repository/plugin-releases/sonia/scm/plugins/scm-repository-mirror-plugin/3.3.1/scm-repository-mirror-plugin-3.3.1.smp"
+checksum: "b3894dabe641cc23c42fa4c696e9303d7cbb8e66caaea35803ee8c5b54da37c5"
+isScm4Compatible: false
+optionalDependencies:
+- "scm-mail-plugin"
+conditions:
+  minVersion: "3.12.0"
