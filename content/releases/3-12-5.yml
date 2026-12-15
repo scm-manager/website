@@ -1,0 +1,11 @@
+tag: 3.12.5
+date: '2026-12-15T16:11:59Z'
+packages:
+- {type: unix, checksum: ae30bfcd743523c44e96d7398a4d9600519b2edf79cbde5361e852d203a41892,
+  url: 'https://packages.scm-manager.org/repository/releases/sonia/scm/packaging/unix/3.12.5/unix-3.12.5.tar.gz'}
+- {type: windows, checksum: 137a903e51d3bddf26445a34aa06b9e0b0a48c5fb678a65bd0265375d46ee55c,
+  url: 'https://packages.scm-manager.org/repository/releases/sonia/scm/packaging/windows/3.12.5/windows-3.12.5.zip'}
+- {type: debian}
+- {type: redhat}
+- {type: docker}
+- {type: k8s}
