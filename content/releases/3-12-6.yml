@@ -1,11 +1,14 @@
 tag: 3.12.6
 date: '2026-12-16T15:20:10Z'
 packages:
-- {type: unix, checksum: 7a57db86af23c6b38c0e50ee7cdf26d3d7d89cabf4a3c6115b0efd23c9ef5364,
-  url: 'https://packages.scm-manager.org/repository/releases/sonia/scm/packaging/unix/3.12.6/unix-3.12.6.tar.gz'}
-- {type: windows, checksum: 86a2a5a4f4b9f549d88a513f62d37d02b5e0e466ce469671b1c3975cdb3ff21e,
-  url: 'https://packages.scm-manager.org/repository/releases/sonia/scm/packaging/windows/3.12.6/windows-3.12.6.zip'}
-- {type: debian}
-- {type: redhat}
-- {type: docker}
-- {type: k8s}
+- type: unix
+  checksum: 7a57db86af23c6b38c0e50ee7cdf26d3d7d89cabf4a3c6115b0efd23c9ef5364
+  url: https://packages.scm-manager.org/repository/releases/sonia/scm/packaging/unix/3.12.6/unix-3.12.6.tar.gz
+- type: windows
+  checksum: 86a2a5a4f4b9f549d88a513f62d37d02b5e0e466ce469671b1c3975cdb3ff21e
+  url: https://packages.scm-manager.org/repository/releases/sonia/scm/packaging/windows/3.12.6/windows-3.12.6.zip
+- type: debian
+- type: redhat
+- type: docker
+- type: k8s
+- type: ces
